@@ -223,13 +223,6 @@
 | **Healthcare API & Reporting System** | Healthcare data APIs with reporting | Client project |
 | **GST Reporting & Invoice Automation** | Automated GST reports and invoice generation | Client project |
 
-### 🧪 Innovation lab
-
-| Project | What it is | Stack | Status |
-| --- | --- | --- | --- |
-| **Nirvona AI** | Personal AI companion — conversational AI explored as a product | LLMs | Personal project |
-| **Anonymous Video Chat** | Real-time anonymous video chat with peer-to-peer media | WebRTC · Socket.IO | Personal project |
-| **AI Advertising Media Planner** | AI-assisted media planning for outdoor advertising campaigns | LLMs | Concept |
 
 > Most of my professional work lives in private client repositories.
 
